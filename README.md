@@ -62,3 +62,7 @@
 [Калькулятор фулфилмента](https://www.upseller.pro/kalkulyator-fulfilmenta?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_6) · [Примеры расчётов](https://www.upseller.pro/ceny?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_7) · [Как сверяют остатки одежды](https://www.upseller.pro/keysy/zhenskaya-odezhda-ostatki-skhodyatsya?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_8)
 
 Условия в примере проверены 18 декабря 2026 года. Количества в смете условные. Тарифы заполняет продавец по своему предложению.
+
+## Сверка после переупаковки
+
+[Два CSV и локальная проверка на Python](repacking/) помогают найти недостачу или пересорт, даже когда общее число единиц совпало.
