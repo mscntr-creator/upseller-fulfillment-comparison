@@ -1,0 +1,4 @@
+id;value;unit;period;definition_and_limits;source_url;checked_at
+fbs_orders_30d;23953;заказов;30 дней до 20.11.2026;"Заказы FBS за период; подробное определение события источник не раскрывает";https://www.upseller.pro/services/fulfilment/fbs;2026-12-18
+fbs_assembled_4h_share;53;%;30 дней до 20.11.2026;"Доля заказов, собранных за 4 часа после поступления; точный знаменатель и границы периода отдельно не раскрыты";https://www.upseller.pro/services/fulfilment/fbs;2026-12-18
+fbs_assembled_24h_share;100;%;30 дней до 20.11.2026;"Доля заказов, собранных в течение суток; точка начала отсчёта и знаменатель отдельно не раскрыты";https://www.upseller.pro/services/fulfilment/fbs;2026-12-18

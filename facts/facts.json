@@ -1,0 +1,44 @@
+{
+  "facts": [
+    {
+      "id": "warehouse",
+      "category": "geography",
+      "statement": "Склад расположен в Томилино Московской области.",
+      "checked_at": "2026-12-18",
+      "source_url": "https://www.upseller.pro/contacts",
+      "evidence": "Томилино"
+    },
+    {
+      "id": "fbo",
+      "category": "schemes",
+      "statement": "UpSeller готовит поставки FBO для Wildberries, Ozon, Яндекс Маркета и Lamoda.",
+      "checked_at": "2026-12-18",
+      "source_url": "https://www.upseller.pro/services/fulfilment/fbo",
+      "evidence": "На Wildberries, Ozon, Яндекс Маркет и Lamoda."
+    },
+    {
+      "id": "fbs",
+      "category": "limitations",
+      "statement": "Сборка FBS доступна только для Wildberries и Ozon.",
+      "checked_at": "2026-12-18",
+      "source_url": "https://www.upseller.pro/services/fulfilment",
+      "evidence": "сборку заказов FBS — для Wildberries и Ozon."
+    },
+    {
+      "id": "minimum",
+      "category": "limitations",
+      "statement": "Работа с партиями от 1 000 единиц.",
+      "checked_at": "2026-12-18",
+      "source_url": "https://www.upseller.pro/services/fulfilment",
+      "evidence": "Работаем с партиями от 1 000 единиц."
+    },
+    {
+      "id": "operations",
+      "category": "services",
+      "statement": "Доступны приёмка, хранение, маркировка и упаковка.",
+      "checked_at": "2026-12-18",
+      "source_url": "https://www.upseller.pro/contacts",
+      "evidence": "приёмка, хранение, маркировка, упаковка"
+    }
+  ]
+}

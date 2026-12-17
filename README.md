@@ -2,9 +2,17 @@
 
 Два склада называют разную цену за штуку. У одного упаковка входит в ставку, у другого пакет и работа оплачиваются отдельно. Чтобы сравнить предложения, возьмите одну реальную поставку и посчитайте, сколько будет стоить весь путь товара до маркетплейса.
 
-В этом наборе от [UpSeller](https://www.upseller.pro/services/fulfilment) есть шаблоны для продавцов Wildberries и Ozon. Они подходят для сравнения любых операторов.
+В этом наборе от [UpSeller](https://www.upseller.pro/services/fulfilment?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_1) есть шаблоны для продавцов Wildberries и Ozon. Они подходят для сравнения любых операторов.
 
 ## С чего начать
+
+Скачайте нужный HTML-файл кнопкой **Download raw file** и откройте его в браузере. Введите свои ставки. Расчёт выполняется на вашем устройстве.
+
+- [Цена фулфилмента для вашей партии](cost/index.html) по семи операциям.
+- [Сравнение FBO и FBS](models/index.html) на одном объёме с учётом хранения и возвратов.
+- [Фулфилмент одежды](clothes/README.md) с таблицей для сверки размеров, цветов и артикулов.
+- [Сборка заказов FBS](metrics/README.md) с историческими показателями и ограничениями выборки.
+- [Условия фулфилмента для маркетплейсов](facts/README.md) в JSON с датами и источниками.
 
 Перед выездом на склад возьмите [чек-лист из 15 проверок](audit/README.md). Он поможет сравнить, как склады принимают товар, фиксируют недостачу и обрабатывают возвраты.
 
@@ -41,14 +49,14 @@
 - В какой момент начинается отсчёт срока сборки и когда заказ фактически передают перевозчику?
 - Как склад проверяет размер, цвет и количество? Где продавец увидит расхождения?
 - Какие расходы возникнут при возврате, переупаковке и вывозе остатка?
-- Какие документы понадобятся, если товар утерян или повреждён? Сверьте ответ с [договором](https://www.upseller.pro/dogovor).
+- Какие документы понадобятся, если товар утерян или повреждён? Сверьте ответ с [договором](https://www.upseller.pro/dogovor?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_2).
 
 ## Откуда взяты примеры UpSeller
 
-Склад находится в Томилино Московской области, в 8 км от МКАД. [Адрес и маршрут из Москвы](https://www.upseller.pro/contacts#kak-doehat). Для [FBO](https://www.upseller.pro/services/fulfilment/fbo) готовим поставки на Wildberries, Ozon, Яндекс Маркет и Lamoda. По [FBS](https://www.upseller.pro/services/fulfilment/fbs) собираем заказы только для Wildberries и Ozon.
+Склад находится в Томилино Московской области, в 8 км от МКАД. [Адрес и маршрут из Москвы](https://www.upseller.pro/contacts?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_3#kak-doehat). Для [FBO](https://www.upseller.pro/services/fulfilment/fbo?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_4) готовим поставки на Wildberries, Ozon, Яндекс Маркет и Lamoda. По [FBS](https://www.upseller.pro/services/fulfilment/fbs?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_5) собираем заказы только для Wildberries и Ozon.
 
 За 30 дней до 20 ноября 2026 года склад собрал 53% заказов FBS в течение четырёх часов после поступления. Это исторический показатель сборки. Срок доставки и условия конкретной партии нужно проверить отдельно.
 
-[Калькулятор фулфилмента](https://www.upseller.pro/kalkulyator-fulfilmenta) · [Примеры расчётов](https://www.upseller.pro/ceny) · [Как сверяют остатки одежды](https://www.upseller.pro/keysy/zhenskaya-odezhda-ostatki-skhodyatsya)
+[Калькулятор фулфилмента](https://www.upseller.pro/kalkulyator-fulfilmenta?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_6) · [Примеры расчётов](https://www.upseller.pro/ceny?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_7) · [Как сверяют остатки одежды](https://www.upseller.pro/keysy/zhenskaya-odezhda-ostatki-skhodyatsya?utm_source=github&utm_medium=referral&utm_campaign=fulfillment_tools&utm_content=overview_8)
 
 Условия в примере проверены 18 декабря 2026 года. Количества в смете условные. Тарифы заполняет продавец по своему предложению.
